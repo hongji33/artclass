@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "regions": [
   "서울",
   "경기·인천",
@@ -19,15 +19,6 @@
    "realm": "전시",
    "url": "",
    "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202606/58ed119a0b7d485883ae7926b2cf440b.jpg"
-  },
-  {
-   "title": "MMCA 필름앤비디오 2026",
-   "place": "국립현대미술관 서울관",
-   "period": "2026.04.20 ~ 2026.12.20",
-   "region": "서울",
-   "realm": "전시",
-   "url": "",
-   "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202602/d9e4dd01c2124e5c9981cb96f8979844.jpg"
   },
   {
    "title": "SeMA 공용공간 프로젝트 《영원히 교차하는 춤》",
@@ -75,15 +66,6 @@
    "img": "http://www.culture.go.kr/upload/rdf/24/02/show_2024021315381220366.png"
   },
   {
-   "title": "김창열 화가의 집 개관전 &lt;김창열, 물방울의 흔적&gt;",
-   "place": "종로문화재단",
-   "period": "2026.05.29 ~ 2026.12.20",
-   "region": "서울",
-   "realm": "전시",
-   "url": "",
-   "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202608/f673240ab58f486bb52d470357c90d3b.jpg"
-  },
-  {
    "title": "단종 한국 게임, 다시 켜다",
    "place": "국립중앙도서관",
    "period": "2026.07.14 ~ 2026.12.31",
@@ -93,13 +75,22 @@
    "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202608/9f105143b3924aa98a279aa1ae521b06.png"
   },
   {
-   "title": "대학기록관 기획전시 &lt;1996, 무용원 한 발&gt;",
-   "place": "한국예술종합학교 석관동캠퍼스",
-   "period": "2026.03.03 ~ 2026.12.18",
+   "title": "싹, 독립신문",
+   "place": "국립대한민국임시정부기념관",
+   "period": "2026.08.11 ~ 2027.01.17",
    "region": "서울",
    "realm": "전시",
    "url": "",
-   "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202603/70412e6a6ffc4e88bb9b27b83650f671.png"
+   "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202609/2cb667792d054d30b63adbf6a11c4119.jpg"
+  },
+  {
+   "title": "제로: 민속의 길에서 만난 북한",
+   "place": "국립민속박물관",
+   "period": "2026.08.12 ~ 2027.02.14",
+   "region": "서울",
+   "realm": "전시",
+   "url": "",
+   "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202608/8966fe9faefa42739d6822d7d77f0b6b.jpg"
   },
   {
    "title": "태릉선수촌 개촌 60주년 특별전시 &#39;미션 1966, 태릉선수촌 아시아를 겨냥하다&#39;",
@@ -163,6 +154,15 @@
    "realm": "전시",
    "url": "",
    "img": "http://www.culture.go.kr/upload/rdf/25/09/show_2025091611132321211.jpg"
+  },
+  {
+   "title": "양주시립민복진미술관 기획전 《청년 민복진》",
+   "place": "양주시립민복진미술관",
+   "period": "2026.07.21 ~ 2027.03.21",
+   "region": "경기·인천",
+   "realm": "전시",
+   "url": "",
+   "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/de1d2f8361ea4ee083d2bf18e83562d3.jpg"
   },
   {
    "title": "오~감각미술관",
